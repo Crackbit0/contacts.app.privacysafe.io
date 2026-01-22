@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@v1nt1248/3nclient-lib": "0.2.28",
-    "lodash": "4.17.21",
+    "lodash": "4.17.23",
     "pinia": "3.0.3",
     "vue": "3.5.17",
     "vue-router": "4.5.1"
